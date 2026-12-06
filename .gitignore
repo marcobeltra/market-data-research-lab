@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.env
+build/
+dist/
+*.whl
+*.ipynb.tmp
+
+# Generated local research workspace
+demo-work/

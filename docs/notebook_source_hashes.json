@@ -1,0 +1,7 @@
+{
+  "notebooks/01_backtesting_engine.ipynb": "a182a5a0bdced1290e37b824b1d6220575ba3581f28a3f30d70615304a6bfbea",
+  "notebooks/02_quantitative_validation.ipynb": "6d597be22373860ac90dadb3851da5548fa13b8be47fbb76f774446f67793611",
+  "notebooks/03_leaps_and_liquidity.ipynb": "6e63fc35e1ebb081fc75a578a23a82d33fbd0a5dfba894cd0f3fb125ecd6def7",
+  "notebooks/04_market_data_engineering.ipynb": "9d769276d2912fad1b5612d17ed72ab58724104c7031d35e9ba9382b912d2078",
+  "notebooks/05_volatility_surface.ipynb": "f50f6af9fc4847b23c041818bca4f308a7b75f0ccd1880f67b91942c439c08d4"
+}

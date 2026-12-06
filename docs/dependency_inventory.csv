@@ -1,0 +1,55 @@
+distribution,version,license_metadata,license_notice_paths,record_match,record_mismatch,record_missing,record_unhashed,record_outside_site,evidence_scope
+asttokens,3.0.1,Apache 2.0,asttokens-3.0.1.dist-info/licenses/LICENSE,14,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+attrs,26.1.0,MIT,attrs-26.1.0.dist-info/licenses/LICENSE,36,0,0,20,0,Historical RC1 local RECORD audit; not current lock
+comm,0.2.3,BSD License,comm-0.2.3.dist-info/licenses/LICENSE,8,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+contourpy,1.3.3,BSD License,contourpy-1.3.3.dist-info/LICENSE,25,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+cycler,0.12.1,BSD License,cycler-0.12.1.dist-info/LICENSE,8,0,0,2,0,Historical RC1 local RECORD audit; not current lock
+debugpy,1.8.20,MIT License,debugpy-1.8.20.dist-info/licenses/LICENSE,291,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+decorator,5.3.1,BSD-2-Clause,decorator-5.3.1.dist-info/licenses/LICENSE.txt,9,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+executing,2.2.1,MIT License,executing-2.2.1.dist-info/LICENSE.txt,14,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+fastjsonschema,2.21.2,BSD License,fastjsonschema-2.21.2.dist-info/licenses/AUTHORS; fastjsonschema-2.21.2.dist-info/licenses/LICENSE,17,0,0,10,0,Historical RC1 local RECORD audit; not current lock
+fonttools,4.63.0,MIT,fonttools-4.63.0.dist-info/licenses/LICENSE; fonttools-4.63.0.dist-info/licenses/LICENSE.external,359,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+iniconfig,2.3.0,MIT,iniconfig-2.3.0.dist-info/licenses/LICENSE,11,0,0,4,0,Historical RC1 local RECORD audit; not current lock
+ipykernel,7.2.0,BSD-3-Clause,ipykernel-7.2.0.dist-info/licenses/LICENSE,55,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+ipython,9.14.0,BSD-3-Clause,ipython-9.14.0.dist-info/licenses/COPYING.rst; ipython-9.14.0.dist-info/licenses/LICENSE,186,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+ipython-pygments-lexers,1.1.1,BSD License,ipython_pygments_lexers-1.1.1.dist-info/LICENSE,7,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+jedi,0.20.0,MIT License,jedi-0.20.0.dist-info/LICENSE.txt; jedi/third_party/django-stubs/LICENSE.txt; jedi/third_party/typeshed/LICENSE,5627,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+jsonschema,4.26.0,MIT,jsonschema-4.26.0.dist-info/licenses/COPYING,44,0,0,11,0,Historical RC1 local RECORD audit; not current lock
+jsonschema-specifications,2025.9.1,MIT,jsonschema_specifications-2025.9.1.dist-info/licenses/COPYING,29,0,0,3,0,Historical RC1 local RECORD audit; not current lock
+jupyter-client,8.8.0,BSD License,jupyter_client-8.8.0.dist-info/licenses/LICENSE,45,0,0,26,0,Historical RC1 local RECORD audit; not current lock
+jupyter-core,5.9.1,BSD-3-Clause,jupyter_core-5.9.1.dist-info/licenses/LICENSE,17,0,0,5,0,Historical RC1 local RECORD audit; not current lock
+kiwisolver,1.5.0,BSD License,kiwisolver-1.5.0.dist-info/licenses/LICENSE,11,0,0,3,0,Historical RC1 local RECORD audit; not current lock
+matplotlib,3.10.8,Python Software Foundation License,matplotlib-3.10.8.dist-info/LICENSE; matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU; matplotlib/mpl-data/fonts/ttf/LICENSE_STIX,595,0,0,97,0,Historical RC1 local RECORD audit; not current lock
+matplotlib-inline,0.2.2,BSD-3-Clause,matplotlib_inline-0.2.2.dist-info/licenses/LICENSE,10,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+nbclient,0.10.4,BSD License,nbclient-0.10.4.dist-info/licenses/LICENSE,15,0,0,8,0,Historical RC1 local RECORD audit; not current lock
+nbformat,5.10.4,BSD License,nbformat-5.10.4.dist-info/licenses/LICENSE,55,0,0,37,0,Historical RC1 local RECORD audit; not current lock
+nest-asyncio,1.6.0,BSD License,nest_asyncio-1.6.0.dist-info/LICENSE,7,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+numpy,2.3.5,BSD License,numpy-2.3.5.dist-info/LICENSE.txt; numpy/_core/include/numpy/random/LICENSE.txt; numpy/ma/LICENSE; numpy/random/LICENSE.md,901,0,0,136,0,Historical RC1 local RECORD audit; not current lock
+packaging,25.0,Apache Software License; BSD License,packaging-25.0.dist-info/licenses/LICENSE; packaging-25.0.dist-info/licenses/LICENSE.APACHE; packaging-25.0.dist-info/licenses/LICENSE.BSD; packaging/licenses/__init__.py; packaging/licenses/_spdx.py,24,0,0,4,0,Historical RC1 local RECORD audit; not current lock
+pandas,2.2.3,BSD License,pandas-2.2.3.dist-info/LICENSE,1510,0,0,254,0,Historical RC1 local RECORD audit; not current lock
+parso,0.8.7,MIT License,parso-0.8.7.dist-info/LICENSE.txt,38,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+pexpect,4.9.0,ISC License (ISCL),pexpect-4.9.0.dist-info/LICENSE,25,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+pillow,12.3.0,MIT-CMU,pillow-12.3.0.dist-info/licenses/LICENSE,142,0,0,26,0,Historical RC1 local RECORD audit; not current lock
+platformdirs,4.10.0,MIT,platformdirs-4.10.0.dist-info/licenses/LICENSE,15,0,0,6,0,Historical RC1 local RECORD audit; not current lock
+pluggy,1.6.0,MIT License,pluggy-1.6.0.dist-info/licenses/LICENSE,15,0,0,9,0,Historical RC1 local RECORD audit; not current lock
+prompt-toolkit,3.0.52,BSD License,prompt_toolkit-3.0.52.dist-info/licenses/AUTHORS.rst; prompt_toolkit-3.0.52.dist-info/licenses/LICENSE,153,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+psutil,7.2.2,BSD-3-Clause,psutil-7.2.2.dist-info/LICENSE,17,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+ptyprocess,0.7.0,ISC License (ISCL),ptyprocess-0.7.0.dist-info/LICENSE,9,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+pure-eval,0.2.3,MIT License,pure_eval-0.2.3.dist-info/LICENSE.txt,12,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+pygments,2.20.0,BSD-2-Clause,pygments-2.20.0.dist-info/licenses/AUTHORS; pygments-2.20.0.dist-info/licenses/LICENSE,346,0,0,22,0,Historical RC1 local RECORD audit; not current lock
+pyparsing,3.3.2,MIT,pyparsing-3.3.2.dist-info/licenses/LICENSE,24,0,0,12,0,Historical RC1 local RECORD audit; not current lock
+pytest,9.0.2,MIT,pytest-9.0.2.dist-info/licenses/LICENSE,83,0,0,73,0,Historical RC1 local RECORD audit; not current lock
+python-dateutil,2.9.0.post0,BSD License; Apache Software License,python_dateutil-2.9.0.post0.dist-info/LICENSE,26,0,0,14,0,Historical RC1 local RECORD audit; not current lock
+pytz,2026.2,MIT License,pytz-2026.2.dist-info/LICENSE.txt,617,0,0,6,0,Historical RC1 local RECORD audit; not current lock
+pyzmq,27.1.0,BSD License,pyzmq-27.1.0.dist-info/licenses/LICENSE.md; pyzmq-27.1.0.dist-info/licenses/licenses/LICENSE.libsodium.txt; pyzmq-27.1.0.dist-info/licenses/licenses/LICENSE.tornado.txt; pyzmq-27.1.0.dist-info/licenses/licenses/LICENSE.zeromq.txt,97,0,0,24,0,Historical RC1 local RECORD audit; not current lock
+referencing,0.37.0,MIT,referencing-0.37.0.dist-info/licenses/COPYING,20,0,0,7,0,Historical RC1 local RECORD audit; not current lock
+rpds-py,2026.5.1,MIT,rpds_py-2026.5.1.dist-info/licenses/LICENSE,10,0,0,2,0,Historical RC1 local RECORD audit; not current lock
+scipy,1.17.0,BSD License,scipy-1.17.0.dist-info/LICENSE.txt; scipy/_lib/_uarray/LICENSE; scipy/fft/_pocketfft/LICENSE.md; scipy/integrate/LICENSE_DOP; scipy/spatial/qhull_src/COPYING_QHULL.txt,1426,0,0,404,0,Historical RC1 local RECORD audit; not current lock
+setuptools,82.0.1,MIT,setuptools-82.0.1.dist-info/licenses/LICENSE; setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE; setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE; setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE; setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE; setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE; setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE; setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE; setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE; setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.APACHE; setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.BSD; setuptools/_vendor/packaging/licenses/__init__.py; setuptools/_vendor/packaging/licenses/_spdx.py; setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE; setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE; setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt; setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE; setuptools/config/NOTICE; setuptools/config/_validate_pyproject/NOTICE,439,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+six,1.17.0,MIT License,six-1.17.0.dist-info/LICENSE,7,0,0,2,0,Historical RC1 local RECORD audit; not current lock
+stack-data,0.6.3,MIT License,stack_data-0.6.3.dist-info/LICENSE.txt,13,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+tornado,6.5.6,Apache Software License,tornado-6.5.6.dist-info/licenses/LICENSE,98,0,0,7,0,Historical RC1 local RECORD audit; not current lock
+traitlets,5.15.0,BSD License,traitlets-5.15.0.dist-info/licenses/LICENSE,30,0,0,19,0,Historical RC1 local RECORD audit; not current lock
+tzdata,2026.2,Apache-2.0,tzdata-2026.2.dist-info/licenses/LICENSE; tzdata-2026.2.dist-info/licenses/licenses/LICENSE_APACHE,634,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+wcwidth,0.7.0,MIT,wcwidth-0.7.0.dist-info/licenses/LICENSE,29,0,0,1,0,Historical RC1 local RECORD audit; not current lock
+duckdb,1.4.5,MIT,,,,,,,Block III independent reviewer; Linux native install and metadata; not local RECORD audit

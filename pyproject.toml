@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=84.1.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "options-research-lab"
+version = "0.5.0a5"
+description = "Standalone synthetic options research demonstration"
+requires-python = ">=3.12"
+dependencies = ["numpy", "pandas", "scipy", "matplotlib"]
+[project.optional-dependencies]
+data = ["duckdb==1.4.5"]
+research = ["pytest>=9.0.3", "nbformat", "nbclient", "ipykernel"]
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
