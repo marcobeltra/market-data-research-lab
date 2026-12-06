@@ -22,38 +22,80 @@ The diagram shows the architecture of the executable **Research Lab**. It follow
 | :---: | :---: | :---: | :---: | :---: |
 | Analytical rows | Instruments and market references | External data sources | Currencies covered | Archived US options and volatility history |
 
-*Scale of the original private platform, December 2026 inventory; not the synthetic dataset in this repository. The archive includes licensed historical data accessed through tables and views. The instrument universe includes experimental historical acquisitions, not only regularly refreshed instruments. The options archive spans 1996–2025; subsequent collection has a coverage gap. Figures are provisional for public use, subject to data-rights clearance.*
+*Original Market Data platform · December 2026 inventory. Analytical rows include archived historical datasets; the instrument universe includes experimental acquisitions.*
 
 ## Market and asset class coverage
 
 The original platform integrates eight broad market-data domains, supported by macroeconomic, fundamental and reference datasets. Coverage includes directly observed instruments and indirect exposures through indices and ETFs; it does not imply that every instrument is tradable in the backtesting engine.
 
-| Market domain | Coverage of the original platform |
-|---|---|
-| **Equities, indices & ETFs** | US equities and international listings, European home-market equities, global equity indices across the Americas, Europe and Asia, sector and thematic ETFs, including AI, robotics, semiconductors and infrastructure; price and total-return series. |
-| **Options** | Equity, ETF and index options; American and European exercise conventions; standard, weekly and long-dated options (LEAPS); option chains, standardised options, forwards, bid/ask, volume and open interest; selected options on bond and currency futures. |
-| **Volatility** | Implied-volatility smiles and surfaces, skew and term structure; realised volatility, volatility indices, volatility futures and risk premia. |
-| **Futures** | Equity indices, government bonds, short-term interest rates, currencies, energy, metals, agricultural products and volatility; continuous and individual contract series, roll-adjusted returns, term structures and carry. |
-| **Interest rates & yield curves** | Nominal, real, zero-coupon, par and forward curves across major economies; overnight and interbank rates, OIS and swaps, inflation breakevens, term premia and sovereign spreads. |
-| **Fixed income & money markets** | Developed- and emerging-market sovereign bonds, supranational and agency debt; Treasury and short-rate instruments, credit spreads and bond/credit ETF exposures. |
-| **Foreign exchange** | Spot exchange rates, official fixings, currency futures and options on currency futures, implied volatility and FX carry. |
-| **Commodities** | Energy, precious and industrial metals, agricultural and livestock markets; futures, physical reference prices, inventories, institutional monthly series and commodity ETFs. |
+### Equities, indices and ETFs
 
-**Complementary datasets:** macroeconomic and monetary indicators, inflation, employment, financial conditions, central-bank liquidity, historical data vintages, futures positioning, systematic risk factors, quarterly fundamentals, earnings announcements, dividends and corporate actions. The separate thesis research archive is not included in the platform-scale figures above.
+US equities, international listings and European home-market equities; global indices across the Americas, Europe and Asia; sector and thematic ETFs, including AI, robotics, semiconductors and infrastructure. Price and total-return series.
 
-The downloadable Research Lab implements a smaller synthetic universe of equities, European options, FX, rates, implied volatility and macro observations. The wider catalogue above describes the original project, not additional datasets included in this repository.
+### Options
+
+Equity, ETF and index options; American and European exercise conventions; standard, weekly and long-dated options (LEAPS). Option chains, standardised options, forwards, bid/ask quotes, volume and open interest; selected options on bond and currency futures.
+
+### Volatility
+
+Implied-volatility smiles and surfaces, skew and term structure; realised volatility, volatility indices, volatility futures and volatility risk premia.
+
+### Futures
+
+Equity-index, government-bond, short-rate, currency, energy, metals, agricultural and volatility futures. Continuous and individual contract series, roll-adjusted returns, term structures and carry.
+
+### Interest rates and yield curves
+
+Nominal, real, zero-coupon, par and forward curves across major economies; overnight and interbank rates, OIS and swaps, inflation breakevens, term premia and sovereign spreads.
+
+### Fixed income and money markets
+
+Developed- and emerging-market sovereign bonds, supranational and agency debt; Treasury and short-rate instruments, credit spreads and bond or credit ETF exposures.
+
+### Foreign exchange
+
+Spot exchange rates, official fixings, currency futures and options on currency futures, implied volatility and FX carry.
+
+### Commodities
+
+Energy, precious and industrial metals, agricultural and livestock markets; futures, physical reference prices, inventories, institutional monthly series and commodity ETFs.
+
+### Complementary datasets
+
+Macroeconomic and monetary indicators, inflation, employment, financial conditions, central-bank liquidity, historical data vintages, futures positioning, systematic risk factors, quarterly fundamentals, earnings announcements, dividends and corporate actions.
+
+The wider catalogue describes the original platform. The executable Research Lab uses a smaller synthetic universe of equities, European options, FX, rates, implied volatility and macro observations. The separate thesis research archive is excluded from the platform-scale figures.
 
 ## Engineering and research capabilities
 
-The three layers in the architecture organise the software and the research workflow. The table distinguishes the broader private platform from the directly inspectable implementation in this repository.
+The capabilities below follow the architecture shown above, with the original platform and its executable synthetic companion distinguished at each stage.
 
-| Architecture layer | Original Market Data | Executable Research Lab |
-|---|---|---|
-| **01 / Data infrastructure** | Multi-source collection, immutable raw records, incremental ETL/ELT, history fingerprints, cross-source reconciliation, quality flags, rebuildable analytical database and controlled recovery. | Versioned contracts, synthetic adapters, content-addressed batches, quarantine, deduplication, Parquet/DuckDB storage, SQLite reference backend and deterministic recovery. |
-| **Point-in-time interface** | Publication-date controls, macro vintages, historical identifiers, fenced data access and availability-aware research. | Revision-aware SQL, as-of queries, preserved publication times, lineage and persisted-data-to-engine replay. |
-| **02 / Derivatives analytics** | Forward-based pricing, American-option adjustments, quality-weighted IV surfaces, volatility-history reconciliation and sovereign yield-curve construction. | European pricing, Greeks, IV inversion, parity-implied forwards, weighted total-variance calibration, bounded interpolation and finite-grid arbitrage diagnostics. |
-| **02 / Portfolio simulation** | Event-driven multi-asset backtesting, execution and liquidity models, collateral, financing, futures, multi-currency accounting, corporate actions and contract settlement. | Event-driven options engine and a separate long-only multi-currency ledger; explicit spreads, fees, FX conversion, dividends, splits and settlement. |
-| **03 / Research and risk analytics** | Portfolio construction, Greek and performance attribution, exposure/timing/compounding analysis, full-revaluation stress, strategy comparisons and statistical inference. | Dynamic reserve allocation, delta-replication benchmarks, wealth attribution, multi-factor stress, PSR/DSR, holdout experiments and stationary bootstrap. |
+### 01 / Data infrastructure
+
+- **Original Market Data:** multi-source collection, immutable raw records, incremental ETL/ELT, history fingerprints, cross-source reconciliation, quality flags, rebuildable analytical storage and controlled recovery.
+- **Executable Research Lab:** versioned data contracts, synthetic adapters, content-addressed batches, quarantine, deduplication, Parquet/DuckDB storage, SQLite reference backend and deterministic recovery.
+
+**Point-in-time research interface**
+
+- **Original Market Data:** publication-date controls, macro vintages, historical identifiers, fenced data access and availability-aware research.
+- **Executable Research Lab:** revision-aware SQL, as-of queries, preserved publication times, lineage and persisted-data-to-engine replay.
+
+### 02 / Financial engine
+
+**Derivatives analytics**
+
+- **Original Market Data:** forward-based pricing, American-option adjustments, quality-weighted IV surfaces, volatility-history reconciliation and sovereign yield-curve construction.
+- **Executable Research Lab:** European pricing, Greeks, IV inversion, parity-implied forwards, weighted total-variance calibration, bounded interpolation and finite-grid arbitrage diagnostics.
+
+**Portfolio simulation**
+
+- **Original Market Data:** event-driven multi-asset backtesting, execution and liquidity models, collateral, financing, futures, multi-currency accounting, corporate actions and contract settlement.
+- **Executable Research Lab:** event-driven options engine and a separate long-only multi-currency ledger, with explicit spreads, fees, FX conversion, dividends, splits and settlement.
+
+### 03 / Research and risk analytics
+
+- **Original Market Data:** portfolio construction, Greek and performance attribution, exposure, timing and compounding analysis, full-revaluation stress, strategy comparisons and statistical inference.
+- **Executable Research Lab:** dynamic reserve allocation, delta-replication benchmarks, wealth attribution, multi-factor stress, PSR/DSR, holdout experiments and stationary bootstrap.
 
 ### Engineering design principles
 
@@ -121,14 +163,12 @@ Selecting the best strategy from a known zero-alpha universe produces apparently
 
 Validation is organised by the property being tested, rather than by the number of tests executed.
 
-| Validation dimension | Method and purpose in the Research Lab |
-|---|---|
-| Numerical correctness | Independent numerical integration, finite-difference Greeks and parity checks challenge pricing and inversion formulas. |
-| Financial accounting | Independent cash-flow replay and component-level reconciliation check NAV, FX effects, settlement and wealth attribution. |
-| Data quality and recovery | Fault injection, duplicate and conflict handling, hash verification and storage reconstruction test the data lifecycle. |
-| Temporal integrity | As-of queries, later revisions and counterexamples to leakage detection establish what the controls do and do not catch. |
-| Statistical robustness | Known-null experiments, independent holdout paths, multiple-testing sensitivity and bootstrap calibration expose false discoveries and model dependence. |
-| Software regression | Targeted mutation testing and replay of previous experiments check whether tests distinguish incorrect behaviour from correct behaviour. |
+- **Numerical correctness.** Independent numerical integration, finite-difference Greeks and parity checks challenge pricing and inversion formulas.
+- **Financial accounting.** Independent cash-flow replay and component-level reconciliation check NAV, FX effects, settlement and wealth attribution.
+- **Data quality and recovery.** Fault injection, duplicate and conflict handling, hash verification and storage reconstruction test the data lifecycle.
+- **Temporal integrity.** As-of queries, later revisions and counterexamples to leakage detection establish what the controls do and do not catch.
+- **Statistical robustness.** Known-null experiments, independent holdout paths, multiple-testing sensitivity and bootstrap calibration expose false discoveries and model dependence.
+- **Software regression.** Targeted mutation testing and replay of previous experiments check whether tests distinguish incorrect behaviour from correct behaviour.
 
 The five notebooks contain saved outputs for immediate inspection. For execution, consult [reproducibility and dependency status](docs/reproducibility.md) before installing. Four proposed native dependency locks require platform-specific installation and advisory checks. With a trusted, verified environment in a disposable working copy:
 
