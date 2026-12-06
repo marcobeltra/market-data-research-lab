@@ -6,20 +6,13 @@ A research platform connecting the market data lifecycle to portfolio simulation
 
 **Version 1.0 — private release candidate.** See [validation and release status](docs/release_status.md) for verified environments and remaining release checks.
 
+[Research notebooks](#research-notebooks) · [Research results](#selected-research-results) · [Software structure](#software-structure) · [Validation](#validation-and-reproduction)
+
 ## Platform architecture
 
-```mermaid
-flowchart TD
-    A["Synthetic market sources<br/>Equity · Options · FX · Rates · Macro"] --> B["Ingestion & raw archive<br/>Versioned contracts · Content hashes"]
-    B --> C["Normalisation & quality gate<br/>Quarantine · Deduplication · Lineage"]
-    C --> D["Persistent data layer<br/>Parquet · DuckDB · SQLite reference"]
-    D --> E["Point-in-time research interface<br/>As-of queries · Revision history"]
-    E --> F["Derivatives analytics<br/>Pricing · Greeks · IV surfaces"]
-    E --> G["Portfolio simulation<br/>Orders · Execution · Ledgers"]
-    F --> H["Research & risk analytics<br/>Attribution · Stress · Statistical inference"]
-    G --> H
-    H --> I["Five research notebooks"]
-```
+![Platform architecture: synthetic sources, ingestion, quality gate, persistent storage, point-in-time interface, derivatives analytics, portfolio simulation and research notebooks](docs/assets/platform-architecture.png)
+
+[View the vector diagram](docs/assets/platform-architecture.svg) · [Data architecture](docs/data_architecture.md) · [Financial architecture](docs/advanced_financial_architecture.md)
 
 The data layer, pricing models and portfolio simulation are separated from the experiments. Notebooks consume reusable components rather than embed copies of the engine. A reference single-currency engine and an extended long-only multi-currency ledger share financial and data components but remain distinct implementations.
 

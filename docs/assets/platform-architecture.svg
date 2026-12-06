@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="590" viewBox="0 0 1080 590">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#6A8194"/></marker></defs>
+<rect x="1" y="1" width="1078" height="588" rx="18" fill="#F7FAFC" stroke="#CDD9E2" stroke-width="2"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="30" y="34" font-size="13" font-weight="bold" letter-spacing="2" fill="#486477">01 / DATA INFRASTRUCTURE</text>
+
+<rect x="30" y="50" width="235" height="88" rx="9" fill="#FFFFFF" stroke="#B9CDD8" stroke-width="1.5"/>
+<text x="147.5" y="77" font-size="17" font-weight="bold" text-anchor="middle" fill="#19374B">Synthetic sources</text>
+<text x="147.5" y="99" font-size="13" text-anchor="middle" fill="#4C6372">Equity · Options · FX</text>
+<text x="147.5" y="116" font-size="13" text-anchor="middle" fill="#4C6372">Rates · Macro</text>
+<rect x="290" y="50" width="235" height="88" rx="9" fill="#FFFFFF" stroke="#B9CDD8" stroke-width="1.5"/>
+<text x="407.5" y="77" font-size="17" font-weight="bold" text-anchor="middle" fill="#19374B">Raw archive</text>
+<text x="407.5" y="99" font-size="13" text-anchor="middle" fill="#4C6372">Incremental ingestion</text>
+<text x="407.5" y="116" font-size="13" text-anchor="middle" fill="#4C6372">Content hashes · Lineage</text>
+<rect x="550" y="50" width="235" height="88" rx="9" fill="#FFFFFF" stroke="#B9CDD8" stroke-width="1.5"/>
+<text x="667.5" y="77" font-size="17" font-weight="bold" text-anchor="middle" fill="#19374B">Quality gate</text>
+<text x="667.5" y="99" font-size="13" text-anchor="middle" fill="#4C6372">Schema · Normalisation</text>
+<text x="667.5" y="116" font-size="13" text-anchor="middle" fill="#4C6372">Quarantine · Deduplication</text>
+<rect x="810" y="50" width="240" height="88" rx="9" fill="#21465D" stroke="#21465D" stroke-width="1.5"/>
+<text x="930.0" y="77" font-size="17" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Persistent storage</text>
+<text x="930.0" y="99" font-size="13" text-anchor="middle" fill="#DCEAF0">Parquet · DuckDB</text>
+<text x="930.0" y="116" font-size="13" text-anchor="middle" fill="#DCEAF0">SQLite reference backend</text>
+<path d="M265 94 H288" fill="none" stroke="#6A8194" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M525 94 H548" fill="none" stroke="#6A8194" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M785 94 H808" fill="none" stroke="#6A8194" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M930 138 V158 H540 V176" fill="none" stroke="#6A8194" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="235" y="178" width="610" height="68" rx="9" fill="#E6F2F1" stroke="#8CBEBB" stroke-width="1.5"/>
+<text x="540.0" y="205" font-size="17" font-weight="bold" text-anchor="middle" fill="#19374B">Point-in-time research interface</text>
+<text x="540.0" y="227" font-size="13" text-anchor="middle" fill="#4C6372">As-of SQL queries · Revision history · Reproducible market inputs</text>
+<text x="30" y="280" font-size="13" font-weight="bold" letter-spacing="2" fill="#486477">02 / FINANCIAL ENGINE</text>
+<path d="M540 246 V270 H280 V296" fill="none" stroke="#6A8194" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M540 246 V270 H800 V296" fill="none" stroke="#6A8194" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="30" y="298" width="500" height="83" rx="9" fill="#FFFFFF" stroke="#B9CDD8" stroke-width="1.5"/>
+<text x="280.0" y="325" font-size="17" font-weight="bold" text-anchor="middle" fill="#19374B">Derivatives analytics</text>
+<text x="280.0" y="347" font-size="13" text-anchor="middle" fill="#4C6372">European pricing · Greeks · IV inversion</text>
+<text x="280.0" y="364" font-size="13" text-anchor="middle" fill="#4C6372">Forward estimation · Volatility surfaces</text>
+<rect x="550" y="298" width="500" height="83" rx="9" fill="#FFFFFF" stroke="#B9CDD8" stroke-width="1.5"/>
+<text x="800.0" y="325" font-size="17" font-weight="bold" text-anchor="middle" fill="#19374B">Portfolio simulation</text>
+<text x="800.0" y="347" font-size="13" text-anchor="middle" fill="#4C6372">Event-driven execution · Single-currency engine</text>
+<text x="800.0" y="364" font-size="13" text-anchor="middle" fill="#4C6372">Separate multi-currency ledger · Corporate actions</text>
+<path d="M280 381 V403 H540 V423" fill="none" stroke="#6A8194" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M800 381 V403 H540 V423" fill="none" stroke="#6A8194" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="30" y="420" font-size="13" font-weight="bold" letter-spacing="2" fill="#486477">03 / RESEARCH</text>
+<rect x="235" y="425" width="610" height="65" rx="9" fill="#216B70" stroke="#216B70" stroke-width="1.5"/>
+<text x="540.0" y="452" font-size="17" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Research and risk analytics</text>
+<text x="540.0" y="474" font-size="13" text-anchor="middle" fill="#DCEAF0">Attribution · Dynamic allocation · Stress · Statistical inference</text>
+<path d="M540 490 V510" fill="none" stroke="#6A8194" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="30" y="512" width="1020" height="58" rx="8" fill="#E7EDF2" stroke="#B9CDD8"/>
+<text x="540" y="533" text-anchor="middle" font-size="15" font-weight="bold" fill="#19374B">Five reproducible research notebooks</text>
+<text x="540" y="553" text-anchor="middle" font-size="13" fill="#4C6372">Data engineering  ·  Backtesting  ·  Volatility surface  ·  Model risk  ·  Portfolio research</text></g></svg>
