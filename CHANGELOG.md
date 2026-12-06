@@ -1,3 +1,9 @@
+# 1.0.0rc1 — portfolio presentation candidate
+
+- Adopt Market Data Research Lab branding and a research-pipeline reading order.
+- Refresh the README and architecture diagram; retain notebook identifiers and all calculation outputs.
+- Carry forward the a5 release gates; no public release or license grant.
+
 ## 0.5.0a5 — cumulative independent-review remediation
 
 - Added drift sensitivity and full exploratory trial ledger to NB03/NB02.

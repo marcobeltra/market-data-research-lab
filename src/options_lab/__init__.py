@@ -1,2 +1,2 @@
-"""Options Research Lab — standalone synthetic research demonstration."""
-__version__ = '0.5.0a5'
+"""Market Data Research Lab — standalone synthetic research platform."""
+__version__ = '1.0.0rc1'

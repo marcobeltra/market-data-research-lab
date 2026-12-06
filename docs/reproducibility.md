@@ -1,4 +1,6 @@
-# Current reproducibility status — 0.5.0a5
+# Current reproducibility status — 1.0.0rc1
+
+The 1.0 presentation candidate retains a5 computations and outputs. The evidence below is version-specific; the proposed native locks and outstanding platform checks are unchanged.
 
 Independent Block III review of a3 completed the Linux native gate on 3.12 and 3.13 (DuckDB 1.4.5, 267 tests, all 11 native cases, uninterrupted aggregate replay). See [release status](release_status.md). This is evidence for a3, not an executed patched environment for a5. Local a5 validation uses the installed Linux 3.13 reference environment (262 passed, 11 native skips). NB02/NB03 re-executed; other notebooks retain previously executed outputs. Windows has not been run.
 

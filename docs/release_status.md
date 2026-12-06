@@ -1,4 +1,6 @@
-# Release status — 0.5.0a5
+# Release status — 1.0.0rc1
+
+The 1.0 presentation candidate is an editorial/metadata update of a5, not a new independent native validation or authorization to publish. Historical test results below refer to their actual versions.
 
 **Not authorized for publication.** Current status overrides historical development observations in other documents. Independent AI-assisted review is not human certification.
 
