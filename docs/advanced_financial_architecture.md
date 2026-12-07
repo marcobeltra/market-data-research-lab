@@ -1,6 +1,6 @@
 # Advanced financial architecture — Block II
 
-> **Current review status:** a3 native Linux 3.12/3.13 replay verified independently (11/11 native; 267/267 overall), cross-backend equality and complete aggregate replay. a5 reference checks pass; native replay of a5 and Windows remain open. Earlier counts/skip statements below describe historical development runs, not current reviewer status. See [release status](release_status.md).
+> **Current review status:** Windows/Python 3.12.7 native DuckDB replay completed for the audited release candidate (273 tests, five notebooks). Earlier results and open-gate statements below describe historical checkpoints. See [release status](release_status.md).
 
 
 ## Scope and separation

@@ -44,7 +44,7 @@ Public method reference: [Pricing and Hedging Derivative Securities, Options Mar
 
 The path diagnostic reports realized log-return volatility (sample SD × sqrt(252)), cumulative local option Greek attribution after entry to each strategy’s minimum NAV date and to expiry, and a counterfactual with identical spot path and flat inception IV. This minimum NAV date is not necessarily the maximum-drawdown trough. The original prescribed trajectories have very low realized variation; delta and assumed IV changes explain much of the cushion, and Taylor gamma is not a causal isolation of convexity. Stock-only rows have zero option attribution. No dynamic replication or risky reserve portfolio is modeled.
 
-## Public methodological bibliography (release candidate)
+## Public methodological bibliography
 
 - Black, F. and Scholes, M. (1973), *The Pricing of Options and Corporate Liabilities*, JPE 81(3), 637–654. https://doi.org/10.1086/260062
 - Merton, R. C. (1973), *Theory of Rational Option Pricing*, Bell Journal of Economics and Management Science 4(1), 141–183. https://ideas.repec.org/a/rje/bellje/v4y1973ispringp141-183.html

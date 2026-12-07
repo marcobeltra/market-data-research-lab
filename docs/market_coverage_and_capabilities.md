@@ -42,7 +42,7 @@ Energy, precious and industrial metals, agricultural and livestock markets; futu
 
 Macroeconomic and monetary indicators, inflation, employment, financial conditions, central-bank liquidity, historical data vintages, futures positioning, systematic risk factors, quarterly fundamentals, earnings announcements, dividends and corporate actions.
 
-The wider catalogue describes the original platform. The executable Research Lab uses a smaller synthetic universe of equities, European options, FX, rates, implied volatility and macro observations. The separate thesis research archive is excluded from the platform-scale figures.
+The wider catalogue describes the original platform. The executable Research Lab uses a smaller synthetic universe of equities, European options, FX, rates, implied volatility and macro observations. The separate fixed historical corporate research archive is excluded from the platform-scale figures.
 
 ## Engineering and research capabilities
 

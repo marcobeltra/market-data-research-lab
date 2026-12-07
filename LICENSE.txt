@@ -1,0 +1,7 @@
+Copyright (c) 2026 Marco Beltramin. All rights reserved.
+
+To the extent rights are held by the copyright holder, no permission is granted to reproduce, redistribute, modify, sublicense or commercially exploit the original protected material in this repository, except as expressly permitted by applicable law, the GitHub Terms of Service, or prior written permission from the relevant rights holder.
+
+Third-party material and dependencies remain subject to their own applicable licences and notices. No rights are claimed in third-party material, facts, mathematical methods, or material not protected by copyright. No rights to external market data are granted.
+
+The repository is provided for research and professional portfolio review, without warranty to the extent permitted by applicable law.

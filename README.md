@@ -2,9 +2,9 @@
 
 **Multi-asset data engineering · Financial engineering · Quantitative research**
 
-Market Data is a personal research platform connecting the market data lifecycle to portfolio simulation, derivatives analytics and statistical validation. This repository is its standalone research companion: a modular Python package, persistent analytical storage and five reproducible research studies built entirely on synthetic observations.
+Market Data is a personal financial software platform connecting the market data lifecycle to portfolio simulation, derivatives analytics and statistical validation. This repository is its standalone research companion: a modular Python package, persistent analytical storage and five reproducible research studies built entirely on synthetic observations.
 
-**Version 1.0 — private release candidate.** See [validation and release status](docs/release_status.md) for verified environments and remaining release checks.
+**Version 1.0.0 — research portfolio release.** Verified on Windows with Python 3.12 and DuckDB/Parquet. See [validation and release status](docs/release_status.md) for evidence and scope.
 
 [Architecture](#platform-architecture) · [Market coverage](#market-and-asset-class-coverage) · [Research notebooks](#research-notebooks) · [Research results](#selected-research-results) · [Software structure](#software-structure) · [Validation](#validation-and-reproduction)
 
@@ -24,6 +24,10 @@ The diagram shows the architecture of the executable **Research Lab**. It follow
 
 *Original Market Data platform · December 2026 inventory. Analytical rows include archived historical datasets; the instrument universe includes experimental acquisitions.*
 
+## Project report
+
+The [Project & Technical Report — Market Data v3.0.0 (PDF)](https://github.com/marcobeltra/market-data-research-lab/releases/download/v1.0.0/Market_Data_Project_and_Technical_Report_v3.0.0.pdf) describes the original private Market Data software: architecture, data engineering, derivatives analytics and quantitative methods. Version 3.0.0 identifies that software; this repository is the separate synthetic Research Lab, version 1.0.0. Pages 28–30 (printed page numbers) preserve the earlier RC2 evidence snapshot for this demonstrator; current release evidence is in [release status](docs/release_status.md).
+
 ## Market and asset class coverage
 
 The original platform spans eight market-data domains, complemented by macroeconomic, fundamental and reference datasets. Coverage includes directly observed instruments and indirect exposures; not every instrument is supported for trading in the engine.
@@ -32,7 +36,7 @@ The original platform spans eight market-data domains, complemented by macroecon
 
 [Full textual coverage](docs/market_coverage_and_capabilities.md#market-and-asset-class-coverage) · [Full-resolution image](docs/assets/market-coverage.png) · [Vector source](docs/assets/market-coverage.svg)
 
-The executable Research Lab uses a smaller synthetic universe of equities, European options, FX, rates, implied volatility and macro observations. The separate thesis research archive is excluded from the platform-scale figures.
+The executable Research Lab uses a smaller synthetic universe of equities, European options, FX, rates, implied volatility and macro observations. The separate fixed historical corporate research archive is excluded from the platform-scale figures.
 
 ## Engineering and research capabilities
 
@@ -115,7 +119,7 @@ Validation is organised by the property being tested, rather than by the number 
 - **Statistical robustness.** Known-null experiments, independent holdout paths, multiple-testing sensitivity and bootstrap calibration expose false discoveries and model dependence.
 - **Software regression.** Targeted mutation testing and replay of previous experiments check whether tests distinguish incorrect behaviour from correct behaviour.
 
-The five notebooks contain saved outputs for immediate inspection. For execution, consult [reproducibility and dependency status](docs/reproducibility.md) before installing. Four proposed native dependency locks require platform-specific installation and advisory checks. With a trusted, verified environment in a disposable working copy:
+The five notebooks contain saved outputs for immediate inspection. The saved outputs and figures are the original synthetic snapshot produced with the SQLite reference backend. The 7 December 2026 Windows DuckDB replay and an independent AI-assisted Linux replay reproduced their numerical and scientific meaning; differences include backend labels, synthetic content hashes and last-digit floating-point values. For execution, consult [reproducibility and dependency status](docs/reproducibility.md) before installing. A hash-locked Windows/Python 3.12 environment was installed and replayed end-to-end. Follow the documented bootstrap and installation steps first. In a disposable working copy:
 
 ```bash
 python scripts/verify_snapshot.py
@@ -128,4 +132,4 @@ The runner regenerates notebook and figure outputs; use `--source-only` with the
 
 The Research Lab contains synthetic data and illustrative strategies, not the original private platform, its proprietary source code or its empirical findings. European pricing, daily execution and bounded corporate-action support are modelling choices. The two portfolio engines are distinct; the dynamic allocation study uses the single-currency engine. No live-trading readiness, empirical investment performance or general arbitrage-free guarantee is claimed.
 
-The release candidate remains private pending rights, security and dependency clearance. The original-platform coverage and aggregate figures are included for private editorial review and must be cleared or removed before publication. No public project license has been selected; third-party dependencies retain their respective licenses.
+Original-platform coverage and aggregate figures describe the author’s infrastructure, not data distributed by this repository. No external market-data rights are granted. Copyright © 2026 Marco Beltramin — all rights reserved. See [rights and use](LICENSE.txt); third-party dependencies retain their own licenses.

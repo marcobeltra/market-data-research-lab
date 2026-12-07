@@ -1,6 +1,6 @@
 # Dynamic portfolio research — architecture and financial contracts
 
-> **Current review status:** a3 native Linux 3.12/3.13 replay verified independently (11/11 native; 267/267 overall), cross-backend equality and complete aggregate replay. a5 reference checks pass; native replay of a5 and Windows remain open. Earlier counts/skip statements below describe historical development runs, not current reviewer status. See [release status](release_status.md).
+> **Current review status:** Windows/Python 3.12.7 native DuckDB replay completed for the audited release candidate (273 tests, five notebooks). Earlier results and open-gate statements below describe historical checkpoints. See [release status](release_status.md).
 
 
 The Block III extension preserves the reviewed single-currency engine and uses the same event, quote, order and account-view contracts. The new policy research is independent of the private platform; it does not copy its signals or portfolio rules. The separate long-only multicurrency ledger from Block II is not silently combined with the original engine. These are complementary engine implementations, not a fully unified production ledger.

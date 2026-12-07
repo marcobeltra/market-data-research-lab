@@ -1,6 +1,6 @@
 # Block I extension
 
-> **Current review status:** a3 native Linux 3.12/3.13 replay verified independently (11/11 native; 267/267 overall), cross-backend equality and complete aggregate replay. a5 reference checks pass; native replay of a5 and Windows remain open. Earlier counts/skip statements below describe historical development runs, not current reviewer status. See [release status](release_status.md).
+> **Current review status:** Windows/Python 3.12.7 native DuckDB replay completed for the audited release candidate (273 tests, five notebooks). Earlier results and open-gate statements below describe historical checkpoints. See [release status](release_status.md).
 
 
 The 0.5.0a1 reference run passes 193 pytest cases with 8 native/cross-backend skips. The data audit compares exact full normalized rows with raw lineage and rebuilt generation; 504 daily NAVs plus all corresponding events/holdings equal the direct generator. Existing NB01 adds 252 exact daily NAVs. New quality diagnostics and failure tests cover revision visibility, duplicate/conflict handling, corrupt archive/generation, failed commit, stale locks and missing factors. Native and independent review gates remain open. The record below concerns RC1, not a new reviewer rerun.

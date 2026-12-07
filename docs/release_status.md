@@ -1,8 +1,28 @@
-# Release status — 1.0.0rc1
+# Release status — 1.0.0
 
-The 1.0 presentation candidate is an editorial/metadata update of a5, not a new independent native validation or authorization to publish. Historical test results below refer to their actual versions.
+## Current release evidence (7 December 2026)
 
-**Not authorized for publication.** Current status overrides historical development observations in other documents. Independent AI-assisted review is not human certification.
+The portfolio release retains the validated financial implementation, research notebooks and figures from the audited candidate. Changes after that audit are editorial, dependency-file organization and version metadata only. The audited candidate commit was `e2cae38123733e2c7fc12d5726ff70ff58793a45`.
+
+| Check | Result |
+|---|---|
+| Windows x64, CPython 3.12.7 | Clean upstream binary-wheel installation with hash enforcement |
+| DuckDB 1.4.5 / Parquet | Complete native end-to-end reproduction |
+| Candidate automated suite | 273 passed, no skips |
+| Targeted dynamic mutations | 7/7 deliberately introduced defects detected |
+| Notebooks | Five completed; code cells unchanged; one historical Markdown cell subsequently updated |
+| Saved results | 128 outputs and 34 figures compared; no substantive regression found; 30 figures pixel-identical, four differences explained by backend labels or small numerical variation |
+| Dependency advisory audit | 57 installed distributions; no known vulnerabilities reported after upgrading pip 24.2 to 26.3 on 7 December 2026 |
+| Dependency licences | Declared package metadata reviewed; no third-party wheels distributed |
+| Git integrity and confidentiality | Six reachable candidate commits and 140 distinct blob/path pairs scanned; no pattern/file-type findings; not a comprehensive IP or security certification |
+
+Windows/Python 3.12 is the documented, hash-locked installation target. In the 7 December 2026 final independent AI-assisted review, the 1.0.0 snapshot was also replayed offline on Linux CPython 3.12.3 with DuckDB 1.4.5, pip 26.3 and the same 56 dependency versions using Linux wheels. The reviewer reported 273 tests passed without skips, 7/7 targeted mutations detected, five notebooks executed and no known vulnerabilities in 57 distributions. The separate oracle suite reported 3,136 passed, one PyArrow-dependent skip and one stale version-literal failure. This does not establish a supported Linux installation lock. The checked-in notebook outputs are the original SQLite synthetic reference snapshot; backend names, platform metadata and last-bit numeric differences need not be byte-identical on replay. Content-addressed synthetic archive and batch identifiers can differ when generated floating-point values differ in their last digits. The project is not certified for live trading. AI-assisted independent reviews are not human certification.
+
+The author approved publication of the aggregate infrastructure metrics and selected all rights reserved for original protected material. This is not an independent contractual determination of external data-provider rights. No original licensed observations or private empirical findings are intentionally distributed. See [rights and use](../LICENSE.txt) and [reproduction](reproducibility.md).
+
+## Historical development evidence
+
+The following record describes the earlier candidate and its then-open gates; it is retained for traceability. The current evidence above supersedes its Windows installation, native replay and advisory status. Reviewer rechecks not actually performed remain unclaimed.
 
 ## Independent evidence (candidate 0.5.0a3, 2026-12-06)
 

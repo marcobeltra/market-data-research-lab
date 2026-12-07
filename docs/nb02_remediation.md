@@ -1,6 +1,8 @@
 # Independent NB02 review — development-side dispositions
 
-> Historical checkpoint record. For current reviewer dispositions and open gates, see [release status](release_status.md). RC1 independent review confirmed all eight original Medium findings closed.
+> **Historical record:** this file documents development-stage remediation before the 1.0.0 release. “Pending”, “open” and “no publication” statements describe that checkpoint, not the current release. See [release status](release_status.md).
+
+> At the RC1 checkpoint, the independent review confirmed all eight original Medium findings closed.
 
 Cumulative candidate v0.3.2. Original reviewed candidate v0.2.0. Reviewer verdict PASS WITH CONDITIONS; no Critical/High findings; two new Medium and three new Low findings; two Medium conditions carried from NB01. AI-assisted independent review is not human, legal or security certification. The following are developer dispositions, pending reviewer confirmation.
 

@@ -1,4 +1,11 @@
-# 1.0.0rc1 — portfolio presentation candidate
+# 1.0.0 — first portfolio release
+
+- Finalize research portfolio presentation, static visual identity and rights notice.
+- Record the 7 December 2026 verified Windows/Python 3.12 native DuckDB replay, dependency audit and output comparison.
+- Promote the verified Windows dependency lock and separate pip bootstrap; retain historical unverified locks in Git history, not in the current installation instructions.
+- Update package version metadata only; preserve financial calculations, notebooks and figures.
+
+## 1.0.0rc1 — historical portfolio presentation candidate
 
 - Adopt Market Data Research Lab branding and a research-pipeline reading order.
 - Refresh the README and architecture diagram; retain notebook identifiers and all calculation outputs.

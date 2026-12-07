@@ -1,13 +1,13 @@
 # Synthetic market data infrastructure — Block I
 
-> **Current review status:** a3 native Linux 3.12/3.13 replay verified independently (11/11 native; 267/267 overall), cross-backend equality and complete aggregate replay. a5 reference checks pass; native replay of a5 and Windows remain open. Earlier counts/skip statements below describe historical development runs, not current reviewer status. See [release status](release_status.md).
+> **Current review status:** Windows/Python 3.12.7 native DuckDB replay completed for the audited release candidate (273 tests, five notebooks). Earlier results and open-gate statements below describe historical checkpoints. See [release status](release_status.md).
 
 **Bounded reviewer benchmark (a3, 756 sessions, 6,124 raw records):** median query 0.81 ms SQLite vs 23.80 ms DuckDB; materialization 0.158 vs 5.101 s. The per-query connection and row-wise loading dominate this small workload; no production performance inference. Optimization deferred.
 
 
 ## Purpose and evidence boundary
 
-The shared data package is an independent demonstration of data-engineering and research infrastructure. It is not a reproduction of private collectors, schemas, storage topology or production operations. All inputs are generated locally. The target backend uses DuckDB to create ZSTD-compressed Parquet files partitioned by kind and observation year, then reconstructs a persisted DuckDB table from those files. SQLite is an explicit reference backend for the same logical contract. **The native backend is implemented but not yet executed at this checkpoint**: installation was unavailable in the development environment. Native dependency, round-trip and platform checks are release gates. No automatic backend substitution occurs.
+The shared data package is an independent demonstration of data-engineering and research infrastructure. It is not a reproduction of private collectors, schemas, storage topology or production operations. All inputs are generated locally. The target backend uses DuckDB to create ZSTD-compressed Parquet files partitioned by kind and observation year, then reconstructs a persisted DuckDB table from those files. SQLite is an explicit reference backend for the same logical contract. **The native backend was executed in the final Windows audit**; earlier development checkpoints used the reference backend. See [release status](release_status.md) for the version-specific evidence. No automatic backend substitution occurs.
 
 ## Design and responsibility boundaries
 
